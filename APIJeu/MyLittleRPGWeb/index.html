@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisateur de Monde RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    
+    <section id="auth-section" class="auth-panel">
+    <h2>Connexion</h2>
+
+    <form id="login-form">
+        <input id="login-email" type="email"
+               placeholder="Email" required>
+
+        <input id="login-password" type="password"
+               placeholder="Mot de passe" required>
+
+        <button type="submit" class="btn">Se connecter</button>
+    </form>
+
+    <h2>Inscription</h2>
+
+    <form id="register-form">
+        <input id="register-pseudo" type="text"
+               placeholder="Pseudo" required>
+
+        <input id="register-email" type="email"
+               placeholder="Email" required>
+
+        <input id="register-password" type="password"
+               placeholder="Mot de passe" required>
+
+        <button type="submit" class="btn">Créer un compte</button>
+    </form>
+
+    <p id="auth-message" role="status"></p>
+</section>
+
+    <div class="container" id="game-section" hidden>
+        <div class="header">
+            <h1>🗺️ Visualisateur de Monde RPG</h1>
+            <p>Explorez le monde généré par votre API • <span id="current-position">Position: (25, 25)</span></p>
+        </div>
+        <button id="logout-button" class="btn" type="button">
+            🚪 Se déconnecter
+        </button>
+        <button id="ouvrir-simulateur" class="btn" type="button">
+            ⚔️ Simulateur de combat
+        </button>
+        <button id="changer-theme" class="btn" type="button">
+            🌙 Mode sombre
+        </button>
+        <!-- Simulateur de combat -->
+        <section id="simulateur-combat" class="panel" hidden>
+
+            <h2>Simulateur de combat</h2>
+
+            <button id="fermer-simulateur" class="btn" type="button">
+                Fermer
+            </button>
+
+            <form id="simulateur-form">
+
+                <div class="simulateur-statistiques">
+
+                    <fieldset>
+                        <legend>Personnage</legend>
+
+                        <label for="sim-joueur-pv">Points de vie</label>
+                        <input id="sim-joueur-pv" type="number" readonly>
+
+                        <label for="sim-joueur-force">Force</label>
+                        <input id="sim-joueur-force" type="number" readonly>
+
+                        <label for="sim-joueur-defense">Défense</label>
+                        <input id="sim-joueur-defense" type="number" readonly>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Monstre</legend>
+
+                        <label for="sim-monstre-pv">Points de vie</label>
+                        <input id="sim-monstre-pv" type="number"
+                            min="1" max="10000" required>
+
+                        <label for="sim-monstre-force">Force</label>
+                        <input id="sim-monstre-force" type="number"
+                            min="0" max="10000" required>
+
+                        <label for="sim-monstre-defense">Défense</label>
+                        <input id="sim-monstre-defense" type="number"
+                            min="0" max="10000" required>
+
+                        <button id="charger-monstre" class="btn" type="button">
+                            Charger le monstre sélectionné
+                        </button>
+                    </fieldset>
+
+                </div>
+
+                <button class="btn" type="submit">
+                    Simuler le combat
+                </button>
+
+            </form>
+
+            <div id="simulateur-resultat" role="status"></div>
+
+        </section>
+
+        <!-- Conteneur principal -->
+        <div class="main-content">
+            <!-- Panneau latéral -->
+            <div class="sidebar">
+                <!-- Informations du monde -->
+                <div class="panel">
+                    <h3>📊 Informations</h3>
+                    <div class="world-info">
+                        <div class="info-item">
+                            <span>Taille du monde:</span>
+                            <span id="world-size">50 × 50</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Zone affichée:</span>
+                            <span>20 × 20 tuiles</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Status API:</span>
+                            <span id="api-status" class="status-connected">Connecté</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Tuiles chargées:</span>
+                            <span id="tiles-loaded">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contrôles de navigation -->
+                <div class="panel">
+                    <h3>🧭 Navigation</h3>
+                    <div class="controls">
+                        <div></div>
+                        <button class="btn" onclick="moveView('north')">⬆️ Nord</button>
+                        <div></div>
+                        <button class="btn" onclick="moveView('west')">⬅️ Ouest</button>
+                        <button class="btn btn-refresh" onclick="refreshWorld()">🔄 Actualiser</button>
+                        <button class="btn" onclick="moveView('east')">➡️ Est</button>
+                        <div></div>
+                        <button class="btn" onclick="moveView('south')">⬇️ Sud</button>
+                        <div></div>
+                    </div>
+                </div>
+
+                <!-- Légende -->
+                <div class="panel">
+                    <h3>🏷️ Légende</h3>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <div class="legend-color tile-HERBE"></div>
+                            <span>🌱 Herbe</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color tile-EAU"></div>
+                            <span>🌊 Eau</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color tile-MONTAGNE"></div>
+                            <span>⛰️ Montagne</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color tile-FORET"></div>
+                            <span>🌲 Forêt</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color tile-VILLE"></div>
+                            <span>🏘️ Ville</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color tile-ROUTE"></div>
+                            <span>🛤️ Route</span>
+                        </div>
+                        <hr style="margin: 10px 0; border-color: rgba(255,255,255,0.3);">
+                        <div class="legend-item">
+                            <div class="legend-color non-traversable" style="background: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(255, 0, 0, 0.5) 2px, rgba(255, 0, 0, 0.5) 4px);"></div>
+                            <span>🚫 Non traversable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Détails de la tuile sélectionnée -->
+                <div class="panel" id="tile-details-panel" style="display: none;">
+                    <h3>📍 Tuile Sélectionnée</h3>
+                    <div class="tile-details" id="tile-details">
+                        <!-- Contenu généré dynamiquement -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zone principale - Carte du monde -->
+            <div class="world-container">
+                <div class="world-header">
+                    <h2>🗺️ Carte du Monde</h2>
+                    <div class="coordinates" id="zone-coordinates">
+                        Zone: (20, 20) → (40, 40)
+                    </div>
+                </div>
+
+                <div id="world-content">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Chargement du monde...</p>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div> 
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="simulator.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>

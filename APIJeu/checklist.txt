@@ -1,0 +1,48 @@
+Checklist simple — Ajouter une fonctionnalité
+1. Lire la consigne
+   - Quelles données entrent ?
+   - Qu'est-ce que je dois retourner ?
+2. Faire le Controller
+   [HttpGet("route/{parametre}")]
+3. Valider les paramètres
+   if (...)
+       return BadRequest();
+4. Faire la requête EF
+   _context.Monster
+       .Where(...)
+       .ToListAsync();
+   
+   Selon le besoin : FindAsync, FirstOrDefaultAsync, Where, OrderByDescending, Take.
+5. Retourner le résultat
+   return monsters;
+6. Tester dans Swagger
+   - Si ça ne marche pas ici, ne passe pas encore au JS.
+7. Faire la fonction JavaScript
+   async function maFonction() {
+   }
+8. Récupérer les inputs
+   const valeur = document.getElementById("id").value;
+9. Faire le fetch
+   const response = await fetch(`${API_BASE_URL}/Monster/...`);
+10. Vérifier la réponse
+if (!response.ok) {
+    return;
+}
+
+11. Récupérer le JSON
+const monsters = await response.json();
+
+12. Afficher
+monsters.forEach(monster => {
+    // affichage
+});
+
+13. Tester dans le navigateur
+14. Si erreur :
+    - 404 → route
+    - 400 → paramètres/JSON
+    - undefined → mauvais nom de propriété
+    - erreur JS → F12 Console
+    - requête étrange → F12 Network
+À retenir par cœur
+Consigne → Controller → EF → Swagger → JS → fetch → affichage → test.
