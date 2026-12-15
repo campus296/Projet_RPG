@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://localhost:7156/api";
+const API_BASE_URL = "http://localhost:5143/api";
 
 const TILE_TYPES_URL = {
     0: "img/Plains.png",

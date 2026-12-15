@@ -1,4 +1,4 @@
-const AUTH_API_URL = "https://localhost:7156/api";
+const AUTH_API_URL = "http://localhost:5143/api";
 
 const authSection = document.getElementById("auth-section");
 const gameSection = document.getElementById("game-section");

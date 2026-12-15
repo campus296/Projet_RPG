@@ -41,7 +41,7 @@ namespace MyLittleRPG
 
             // Add Entity Framework
             builder.Services.AddDbContext<MyLittleRPGContext>(options =>
-                options.UseMySql(builder.Configuration.GetConnectionString("DefaultConnection"), ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("DefaultConnection"))));
+                options.UseMySql(builder.Configuration.GetConnectionString("Default"), ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("Default"))));
 
             builder.Services
             .AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
@@ -49,8 +49,8 @@ namespace MyLittleRPG
             {
                 options.Cookie.Name = "MyLittleRPG.Auth";
                 options.Cookie.HttpOnly = true;
-                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;
-                options.Cookie.SameSite = SameSiteMode.None;
+                options.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest;
+                options.Cookie.SameSite = SameSiteMode.Lax;
 
                 options.Events.OnRedirectToLogin = context =>
                 {
@@ -102,7 +102,7 @@ namespace MyLittleRPG
 
             app.UseCors("CorsPolicy");
 
-            app.UseHttpsRedirection();
+            //app.UseHttpsRedirection();
 
             app.UseAuthentication();
 
