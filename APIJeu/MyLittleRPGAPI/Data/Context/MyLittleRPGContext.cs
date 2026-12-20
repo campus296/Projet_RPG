@@ -18,6 +18,7 @@ namespace MyLittleRPG.Data.Context
         public DbSet<TuileDecouverte> TuilesDecouvertes { get; set; }
         public DbSet<InstanceMonster> InstanceMonsters { get; set; }
         public DbSet<Competence> Competences { get; set; }
+        public DbSet<Quete> Quetes { get; set;  }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -98,6 +99,11 @@ namespace MyLittleRPG.Data.Context
             modelBuilder.Entity<Competence>()
                 .HasMany(c => c.Personnages)
                 .WithMany(p => p.Competences);
+
+            // Configuration de la relation entre Personnage et Quetes
+            modelBuilder.Entity<Quete>()
+                .HasMany(c => c.Personnages)
+                .WithMany(p => p.Quetes);
 
         }
     }

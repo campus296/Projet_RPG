@@ -263,6 +263,84 @@
   },
   {
     "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetAvancee",
+    "RelativePath": "api/Monster/recherche-avancee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "forceMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "defenseMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pvMax",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "type",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetPaginated",
+    "RelativePath": "api/Monster/recherche-paginee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "defenseMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "taillePage",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetResume",
+    "RelativePath": "api/Monster/resume",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pvMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "forceMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
     "Method": "GetByStats",
     "RelativePath": "api/Monster/statistiques-combat",
     "HttpMethod": "GET",
@@ -365,6 +443,127 @@
     "ContainingType": "MyLittleRPG.Controllers.PersonnageController",
     "Method": "VoirAutour",
     "RelativePath": "api/Personnage/vision",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "CreateQuete",
+    "RelativePath": "api/Quete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queteDTO",
+        "Type": "MyLittleRPG.DTOs.CreationQueteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "UpdateQuete",
+    "RelativePath": "api/Quete/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "queteDTO",
+        "Type": "MyLittleRPG.DTOs.CreationQueteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "GetParticipants",
+    "RelativePath": "api/Quete/{queteId}/participants",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "GetQuetes",
+    "RelativePath": "api/Quete/{queteId}/personnages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "AjouterQuete",
+    "RelativePath": "api/Quete/{queteId}/personnages/{personnageId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personnageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "queteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "RetirerQuete",
+    "RelativePath": "api/Quete/{queteId}/quetes/{personnageId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personnageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "queteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.QueteController",
+    "Method": "GetMesQuetes",
+    "RelativePath": "api/Quete/me/quetes",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

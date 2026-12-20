@@ -208,6 +208,35 @@ namespace MyLittleRPG.Migrations
                     b.ToTable("Personnages");
                 });
 
+            modelBuilder.Entity("MyLittleRPG.Data.Models.Quete", b =>
+                {
+                    b.Property<int>("IdQuete")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("IdQuete"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<int>("ExperienceRecompense")
+                        .HasColumnType("int");
+
+                    b.Property<int>("NiveauMinimum")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Nom")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
+
+                    b.HasKey("IdQuete");
+
+                    b.ToTable("Quetes");
+                });
+
             modelBuilder.Entity("MyLittleRPG.Data.Models.Tuile", b =>
                 {
                     b.Property<int>("PositionX")
@@ -285,6 +314,21 @@ namespace MyLittleRPG.Migrations
                     b.ToTable("Utilisateurs");
                 });
 
+            modelBuilder.Entity("PersonnageQuete", b =>
+                {
+                    b.Property<int>("PersonnagesIdPersonnage")
+                        .HasColumnType("int");
+
+                    b.Property<int>("QuetesIdQuete")
+                        .HasColumnType("int");
+
+                    b.HasKey("PersonnagesIdPersonnage", "QuetesIdQuete");
+
+                    b.HasIndex("QuetesIdQuete");
+
+                    b.ToTable("PersonnageQuete");
+                });
+
             modelBuilder.Entity("CompetencePersonnage", b =>
                 {
                     b.HasOne("MyLittleRPG.Data.Models.Competence", null)
@@ -354,6 +398,21 @@ namespace MyLittleRPG.Migrations
                     b.Navigation("Personnage");
 
                     b.Navigation("Tuile");
+                });
+
+            modelBuilder.Entity("PersonnageQuete", b =>
+                {
+                    b.HasOne("MyLittleRPG.Data.Models.Personnage", null)
+                        .WithMany()
+                        .HasForeignKey("PersonnagesIdPersonnage")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyLittleRPG.Data.Models.Quete", null)
+                        .WithMany()
+                        .HasForeignKey("QuetesIdQuete")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
                 });
 
             modelBuilder.Entity("MyLittleRPG.Data.Models.Utilisateur", b =>

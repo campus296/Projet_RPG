@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mes quêtes</title>
+    <link rel="stylesheet" href="quete.css">
+    <script src="quetes.js" defer></script>
+</head>
+<body>
+    <h1>Gestion des quêtes</h1>
+
+    <h2>Mes quêtes</h2>
+
+    <button id="btnMesQuetes">
+        Afficher mes quêtes
+    </button>
+
+    <p id="messageQuetes"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nom</th>
+                <th>Description</th>
+                <th>Expérience</th>
+                <th>Niveau minimum</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="resultatsQuetes"></tbody>
+    </table>
+
+    <h2>Créer une quête</h2>
+
+    <form id="formQuete">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" required maxlength="100">
+
+        <label for="description">Description</label>
+        <textarea id="description" required maxlength="500"></textarea>
+
+        <label for="experienceRecompense">Expérience</label>
+        <input type="number" id="experienceRecompense"
+            min="0" max="1000" required>
+
+        <label for="niveauMinimum">Niveau minimum</label>
+        <input type="number" id="niveauMinimum"
+            min="1" max="100" required>
+
+        <button type="submit">Créer la quête</button>
+    </form>
+
+    <p id="messageCreation"></p>
+
+    <script src="quete.js"></script>
+
+
+</body>
+</html>

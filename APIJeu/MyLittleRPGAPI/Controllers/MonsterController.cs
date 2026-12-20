@@ -1,7 +1,9 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 using MyLittleRPG.Data.Context;
+using MyLittleRPG.Data.Models;
 using MyLittleRPG.DTOs;
 using System.Net.WebSockets;
 
@@ -138,7 +140,7 @@ namespace MyLittleRPGAPI.Controllers
                     Nom = m.nom,
                     PointsVie = m.pvBase,
                     Force = m.forceBase,
-                    Defense = m.defBase
+                    Defense = m.defBase,
                 })
                 .ToListAsync();
 
@@ -154,7 +156,8 @@ namespace MyLittleRPGAPI.Controllers
         }
 
         [HttpGet("instances")]
-        public async Task<IActionResult> GetInstanceMonsters([FromQuery] int niveauMin = 1)
+        public async Task<IActionResult> GetInstanceMonsters(
+        [FromQuery] int niveauMin = 1)
         {
             var instances = await _context.InstanceMonsters.Include(i => i.Monster)
             .Include(i => i.Tuile)
@@ -164,5 +167,80 @@ namespace MyLittleRPGAPI.Controllers
 
             return Ok(instances);
         }
+
+        [HttpGet("recherche-avancee")]
+        public async Task<IActionResult> GetAvancee(
+        [FromQuery] int forceMin=0, 
+        [FromQuery] int defenseMin = 0, 
+        [FromQuery] int pvMax = 100, 
+        [FromQuery] string? type = null)
+        {
+            var monstres = await _context.Monster
+            .Where(m => m.forceBase >= forceMin)
+            .Where(m => m.defBase >= defenseMin)
+            .Where(m => m.pvBase <= pvMax)
+            .Where(m => type == null || m.type1 == type || m.type2 == type)
+            .OrderByDescending(m => m.forceBase)
+            .ThenBy(m => m.nom)
+            .ToListAsync();
+
+
+            return Ok(monstres);
+        }
+
+        [HttpGet("recherche-paginee")]
+        public async Task<IActionResult> GetPaginated(
+        [FromQuery] int defenseMin = 0,
+        [FromQuery] int page = 1,
+        [FromQuery] int taillePage = 10)
+        {
+            if (page < 1 || taillePage < 1 || taillePage >50)
+                return BadRequest("Paramètres de pagination invalides.");
+            var query = _context.Monster.Where(m => m.defBase >= defenseMin);
+            int totalResultats = await query.CountAsync();
+            int totalPages = (int)Math.Ceiling(
+                (double)totalResultats / taillePage
+            );
+
+            var monstres = await query
+                .OrderByDescending(m => m.defBase)
+                .ThenBy(m => m.Id)
+                .Skip((page - 1) * taillePage)
+                .Take(taillePage)
+                .ToListAsync();
+
+            return Ok(new
+            {
+                PageActuelle = page,
+                TaillePage = taillePage,
+                TotalResultats = totalResultats,
+                TotalPages = totalPages,
+                Monstres = monstres
+
+            });
+        }
+
+        [HttpGet("resume")]
+        public async Task<IActionResult> GetResume(
+        [FromQuery] int pvMin = 0,
+        [FromQuery] int forceMin = 0)
+        {
+
+            var query = _context.Monster.Where(m => m.pvBase >= pvMin && m.forceBase >= forceMin);
+            var monstres = await query
+                .Select(m => new MonsterResumeDTO
+                {
+                    Id=m.Id,
+                    TypePrincipal=m.type1,
+                    Nom=m.nom,
+                    PuissanceTotale=m.pvBase+m.defBase+m.forceBase
+                }).OrderByDescending(m=>m.PuissanceTotale)
+                .ThenBy(m=>m.Nom)
+                .ToListAsync();
+
+            return Ok(monstres);
+
+        }
+
     }
 }
