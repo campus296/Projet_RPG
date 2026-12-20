@@ -17,13 +17,14 @@ namespace MyLittleRPG.Data.Context
         public DbSet<Personnage> Personnages { get; set; }
         public DbSet<TuileDecouverte> TuilesDecouvertes { get; set; }
         public DbSet<InstanceMonster> InstanceMonsters { get; set; }
+        public DbSet<Competence> Competences { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             // Appel de la méthode de configuration par défaut
             base.OnModelCreating(modelBuilder);
 
-            // Configuration de la relation entre Tuile et Monster
+            // Configuration de la relation entre Utilisateur et Email pour garantir l'unicité de l'email
             modelBuilder.Entity<Utilisateur>()
                 .HasIndex(u => u.Email)
                 .IsUnique();
@@ -92,6 +93,12 @@ namespace MyLittleRPG.Data.Context
                     p.VilleDomicileY
                 })
                 .OnDelete(DeleteBehavior.Restrict);
+
+            // Configuration de la relation entre Personnage et Competence
+            modelBuilder.Entity<Competence>()
+                .HasMany(c => c.Personnages)
+                .WithMany(p => p.Competences);
+
         }
     }
 }

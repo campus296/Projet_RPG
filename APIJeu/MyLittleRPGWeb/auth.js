@@ -1,4 +1,5 @@
-const AUTH_API_URL = "http://localhost:5143/api";
+//const AUTH_API_URL = "http://localhost:5143/api";
+const AUTH_API_URL = "https://localhost:7156/api";
 
 const authSection = document.getElementById("auth-section");
 const gameSection = document.getElementById("game-section");
@@ -20,8 +21,28 @@ async function envoyerAuth(endpoint, donnees) {
     });
 
     if (!response.ok) {
-        const erreur = await response.text();
-        throw new Error(erreur || "Erreur d'authentification.");
+        if (response.status === 401) {
+            throw new Error("Courriel ou mot de passe incorrect.");
+        }
+
+        const contenu = await response.text();
+        let erreur;
+
+        try {
+            erreur = JSON.parse(contenu);
+        } catch {
+            throw new Error(contenu || "Erreur d'authentification.");
+        }
+
+        if (erreur.errors) {
+            throw new Error(
+                Object.values(erreur.errors).flat().join("\n")
+            );
+        }
+
+        throw new Error(
+            erreur.message || erreur.title || "Erreur d'authentification."
+        );
     }
 
     return response.json();

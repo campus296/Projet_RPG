@@ -22,6 +22,45 @@ namespace MyLittleRPG.Migrations
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
 
+            modelBuilder.Entity("CompetencePersonnage", b =>
+                {
+                    b.Property<int>("CompetencesIdCompetence")
+                        .HasColumnType("int");
+
+                    b.Property<int>("PersonnagesIdPersonnage")
+                        .HasColumnType("int");
+
+                    b.HasKey("CompetencesIdCompetence", "PersonnagesIdPersonnage");
+
+                    b.HasIndex("PersonnagesIdPersonnage");
+
+                    b.ToTable("CompetencePersonnage");
+                });
+
+            modelBuilder.Entity("MyLittleRPG.Data.Models.Competence", b =>
+                {
+                    b.Property<int>("IdCompetence")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("IdCompetence"));
+
+                    b.Property<int>("CoutMana")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Nom")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.HasKey("IdCompetence");
+
+                    b.ToTable("Competences");
+                });
+
             modelBuilder.Entity("MyLittleRPG.Data.Models.InstanceMonster", b =>
                 {
                     b.Property<int>("Id")
@@ -244,6 +283,21 @@ namespace MyLittleRPG.Migrations
                         .IsUnique();
 
                     b.ToTable("Utilisateurs");
+                });
+
+            modelBuilder.Entity("CompetencePersonnage", b =>
+                {
+                    b.HasOne("MyLittleRPG.Data.Models.Competence", null)
+                        .WithMany()
+                        .HasForeignKey("CompetencesIdCompetence")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyLittleRPG.Data.Models.Personnage", null)
+                        .WithMany()
+                        .HasForeignKey("PersonnagesIdPersonnage")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
                 });
 
             modelBuilder.Entity("MyLittleRPG.Data.Models.InstanceMonster", b =>

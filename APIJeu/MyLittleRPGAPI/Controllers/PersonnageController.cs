@@ -319,5 +319,31 @@ namespace MyLittleRPG.Controllers
                 NouvelleDecouverte = nouvelleDecouverte
             });
         }
+
+        //Zone de tests et pratiques
+        [HttpGet("utilisateurs-personnages")]
+        public async Task<IActionResult> GetUtilisateursPersonnages(
+        [FromQuery] int niveauMin = 1)
+        {
+    
+            var users=await _context.Utilisateurs.Include(u => u.Personnage)
+            .ThenInclude(p => p.VilleDomicile)
+            .Where(u => u.Personnage != null && u.Personnage.Niveau >= niveauMin)
+            .OrderByDescending(u => u.Personnage.Niveau)
+            .ToListAsync();
+
+            var resultat = users.Select(u => new UtilisateursPersonnagesDTO
+            {
+                UtilisateurId = u.IdUtilisateur,
+                Pseudo = u.Pseudo,
+                IdPersonnage = u.Personnage!.IdPersonnage,
+                NomPersonnage = u.Personnage.Nom,
+                Niveau = u.Personnage.Niveau,
+                VilleDomicileX = u.Personnage.VilleDomicile?.PositionX,
+                VilleDomicileY = u.Personnage.VilleDomicile?.PositionY
+            }).ToList();
+
+            return Ok(resultat);
+        }
     }
 }

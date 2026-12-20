@@ -20,6 +20,7 @@ namespace MyLittleRPG.Controllers
             _context = context;
         }
 
+        // Consultation des caractéristiques d'une tuile existante.
         // GET api/Tuile/{x}/{y} 
         [HttpGet("{x}/{y}")]
         public async Task<ActionResult<TuileDto>> GetTuile(int x, int y)

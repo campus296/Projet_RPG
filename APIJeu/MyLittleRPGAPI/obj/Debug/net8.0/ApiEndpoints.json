@@ -52,6 +52,111 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "CreateCompetence",
+    "RelativePath": "api/Competence",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "competenceDto",
+        "Type": "MyLittleRPG.DTOs.CompetenceDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "UpdateCompetence",
+    "RelativePath": "api/Competence/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "competenceDto",
+        "Type": "MyLittleRPG.DTOs.CompetenceDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "GetCompetences",
+    "RelativePath": "api/Competence/{personnageId}/competences",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personnageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "AjouterCompetence",
+    "RelativePath": "api/Competence/{personnageId}/competences/{competenceId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personnageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "competenceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "RetirerCompetence",
+    "RelativePath": "api/Competence/{personnageId}/competences/{competenceId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personnageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "competenceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.CompetenceController",
+    "Method": "GetMesCompetences",
+    "RelativePath": "api/Competence/me/competences",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
     "Method": "GetById",
     "RelativePath": "api/Monster/{id}",
@@ -63,6 +168,127 @@
         "Name": "id",
         "Type": "System.Int32",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetPaginatedByStats",
+    "RelativePath": "api/Monster/combat-pagination",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "defMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "taillePage",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetByDefense",
+    "RelativePath": "api/Monster/defense",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "defMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "defMax",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetInstanceMonsters",
+    "RelativePath": "api/Monster/instances",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "niveauMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetPaginatedByForce",
+    "RelativePath": "api/Monster/pagination-force",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "forceMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "taillePage",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetByStats",
+    "RelativePath": "api/Monster/statistiques-combat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "forceMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
+    "Method": "GetByPv",
+    "RelativePath": "api/Monster/tri-pv",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pvMin",
+        "Type": "System.Int32",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []
@@ -117,6 +343,22 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyLittleRPG.Controllers.PersonnageController",
+    "Method": "GetUtilisateursPersonnages",
+    "RelativePath": "api/Personnage/utilisateurs-personnages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "niveauMin",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": []
   },
   {

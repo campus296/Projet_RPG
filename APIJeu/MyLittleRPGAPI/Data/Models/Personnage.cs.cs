@@ -34,6 +34,8 @@ namespace MyLittleRPG.Data.Models
 
         public DateTime DateCreation { get; set; } = DateTime.UtcNow;
 
+        public ICollection<Competence> Competences { get; set; } = new List<Competence>();
+
         // Méthode pour vérifier si le personnage est vivant
         public bool EstVivant() {
             {
