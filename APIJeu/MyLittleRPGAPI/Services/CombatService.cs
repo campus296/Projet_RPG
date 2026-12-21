@@ -14,21 +14,12 @@ namespace MyLittleRPG.Services
             _context = context;
         }
 
-        private int CalculerDegats(int force, int defense)
-        {
-            double facteurAleatoire = 0.8 + Random.Shared.NextDouble() * 0.45;
-
-            double degats = (force - defense) * facteurAleatoire;
-
-            return Math.Max(1, (int)Math.Round(degats));
-        }
-
         public CombatResultDTO ResoudreCombat(Personnage personnage, InstanceMonster monstre)
         {
-            int degatsMonstre = CalculerDegats(
+            int degatsMonstre = CalculCombat.CalculerDegats(
                 personnage.Force, monstre.Defense);
 
-            int degatsPersonnage = CalculerDegats(
+            int degatsPersonnage = CalculCombat.CalculerDegats(
                 monstre.Force, personnage.Defense);
 
             monstre.RecevoirDegats(degatsMonstre);

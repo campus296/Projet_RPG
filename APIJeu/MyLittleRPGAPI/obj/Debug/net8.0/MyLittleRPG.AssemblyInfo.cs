@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyLittleRPG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57cf4d8c6710d16da49e26fbd147ae2fdcee3dd2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce7ff29b40c6133e50e2c756ff2fea76d873665e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyLittleRPG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyLittleRPG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,24 +3,96 @@
   "WorkspaceRootPath": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\competencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\competencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\consultationcompetencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\consultationcompetencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\expeditioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\expeditioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\quetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\quetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\personnagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\personnagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\monstercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\monstercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\tuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\tuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\competencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\competencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\simulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\simulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\expeditionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\expeditionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\combatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\combatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\explorationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\explorationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\villeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\villeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\instancemonsterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\instancemonsterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\generertuilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\generertuilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\calculcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\calculcombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\resultatexpeditiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\resultatexpeditiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\evenementexpeditiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\evenementexpeditiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\typeevenementexpedition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\typeevenementexpedition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\consultationcompetencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\consultationcompetencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\competencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\competencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\tuile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\tuile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\consultationquetedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,10 +123,6 @@
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\personnagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\personnagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\personnagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\personnagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -71,24 +139,12 @@
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\context\\mylittlerpgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\competencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\competencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\migrations\\20261220194649_ajoutquetes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:migrations\\20261220194649_ajoutquetes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\dtos\\combatresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:dtos\\combatresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\tuile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:data\\models\\tuile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\data\\models\\tuiledecouverte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -127,14 +183,6 @@
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\tuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\tuilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\migrations\\20261220030452_ajoutcompetences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:migrations\\20261220030452_ajoutcompetences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -149,22 +197,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\combatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\combatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\instancemonsterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\instancemonsterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\generertuilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\generertuilesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\services\\villeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|solutionrelative:services\\villeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{507F7023-7DA6-498D-B303-ACFD6FCD0FE8}|MyLittleRPG.csproj|c:\\users\\utilisateur\\documents\\projet_rpg\\apijeu\\mylittlerpgapi\\migrations\\20261213204251_ajoutinstancemonsteretvilledomicile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -219,17 +251,56 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SimulationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\SimulationDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\SimulationDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\SimulationDTO.cs*",
+              "RelativeToolTip": "DTOs\\SimulationDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:49:35.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ExpeditionController.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\ExpeditionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExpeditionController.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\ExpeditionController.cs*",
+              "RelativeToolTip": "Controllers\\ExpeditionController.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAA4wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:43:28.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T15:50:14.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "CompetenceController.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\CompetenceController.cs",
               "RelativeDocumentMoniker": "Controllers\\CompetenceController.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\CompetenceController.cs",
               "RelativeToolTip": "Controllers\\CompetenceController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAjwIwAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-20T03:07:14.603Z",
               "EditorCaption": ""
@@ -237,396 +308,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "QueteController.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\QueteController.cs",
-              "RelativeDocumentMoniker": "Controllers\\QueteController.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\QueteController.cs",
-              "RelativeToolTip": "Controllers\\QueteController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:49:51.156Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ParticipantQueteDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ParticipantQueteDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\ParticipantQueteDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ParticipantQueteDTO.cs",
-              "RelativeToolTip": "DTOs\\ParticipantQueteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T20:26:06.111Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CreationQueteDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CreationQueteDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CreationQueteDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CreationQueteDTO.cs",
-              "RelativeToolTip": "DTOs\\CreationQueteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:51:17.852Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ConsultationCompetenceDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationCompetenceDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\ConsultationCompetenceDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationCompetenceDTO.cs",
-              "RelativeToolTip": "DTOs\\ConsultationCompetenceDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T03:21:57.945Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Quete.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Quete.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Quete.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Quete.cs",
-              "RelativeToolTip": "Data\\Models\\Quete.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:32:23.71Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "MonsterController.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\MonsterController.cs",
               "RelativeDocumentMoniker": "Controllers\\MonsterController.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\MonsterController.cs",
               "RelativeToolTip": "Controllers\\MonsterController.cs",
-              "ViewState": "AgIAANoAAAAAAAAAAAAYwO0AAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-21T12:57:37.858Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Competence.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Competence.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Competence.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Competence.cs",
-              "RelativeToolTip": "Data\\Models\\Competence.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "QueteController.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\QueteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QueteController.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\QueteController.cs",
+              "RelativeToolTip": "Controllers\\QueteController.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAwL8AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T02:57:39.328Z",
+              "WhenOpened": "2026-12-20T19:49:51.156Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ConsultationQueteDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationQueteDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\ConsultationQueteDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationQueteDTO.cs",
-              "RelativeToolTip": "DTOs\\ConsultationQueteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T20:54:45.846Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PersonnageQueteDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageQueteDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\PersonnageQueteDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageQueteDTO.cs",
-              "RelativeToolTip": "DTOs\\PersonnageQueteDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T20:18:22.677Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "UtilisateursPersonnagesDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\UtilisateursPersonnagesDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\UtilisateursPersonnagesDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\UtilisateursPersonnagesDTO.cs",
-              "RelativeToolTip": "DTOs\\UtilisateursPersonnagesDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T02:51:08.72Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PersonnageController.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\PersonnageController.cs",
-              "RelativeDocumentMoniker": "Controllers\\PersonnageController.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\PersonnageController.cs",
-              "RelativeToolTip": "Controllers\\PersonnageController.cs",
-              "ViewState": "AgIAADcBAAAAAAAAAAAowEkBAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:19:54.122Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Utilisateur.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Utilisateur.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Utilisateur.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Utilisateur.cs",
-              "RelativeToolTip": "Data\\Models\\Utilisateur.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T15:13:52.098Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "PersonnageDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\PersonnageDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageDTO.cs",
-              "RelativeToolTip": "DTOs\\PersonnageDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:38:59.881Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Personnage.cs.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Personnage.cs.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Personnage.cs.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Personnage.cs.cs",
-              "RelativeToolTip": "Data\\Models\\Personnage.cs.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T15:14:16.232Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "TuileDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\TuileDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\TuileDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\TuileDTO.cs",
-              "RelativeToolTip": "DTOs\\TuileDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:39:00.595Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "20261220194649_AjoutQuetes.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220194649_AjoutQuetes.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261220194649_AjoutQuetes.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220194649_AjoutQuetes.cs",
-              "RelativeToolTip": "Migrations\\20261220194649_AjoutQuetes.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:46:50.112Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "MyLittleRPGContext.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Context\\MyLittleRPGContext.cs",
-              "RelativeDocumentMoniker": "Data\\Context\\MyLittleRPGContext.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Context\\MyLittleRPGContext.cs",
-              "RelativeToolTip": "Data\\Context\\MyLittleRPGContext.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAkwG0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:26:46.532Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CompetenceDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CompetenceDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CompetenceDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CompetenceDTO.cs",
-              "RelativeToolTip": "DTOs\\CompetenceDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T03:07:35.838Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "CombatResultDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CombatResultDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\CombatResultDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CombatResultDTO.cs",
-              "RelativeToolTip": "DTOs\\CombatResultDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:40:52.07Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Tuile.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Tuile.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Tuile.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Tuile.cs",
-              "RelativeToolTip": "Data\\Models\\Tuile.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAuwBAAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:23:46.952Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "TuileDecouverte.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TuileDecouverte.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\TuileDecouverte.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TuileDecouverte.cs",
-              "RelativeToolTip": "Data\\Models\\TuileDecouverte.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T22:00:11.046Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "AuthDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\AuthDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\AuthDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\AuthDTO.cs",
-              "RelativeToolTip": "DTOs\\AuthDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:38:56.172Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "InstanceMonster.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\InstanceMonster.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\InstanceMonster.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\InstanceMonster.cs",
-              "RelativeToolTip": "Data\\Models\\InstanceMonster.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:38:12.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Monster.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Monster.cs",
-              "RelativeDocumentMoniker": "Data\\Models\\Monster.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Monster.cs",
-              "RelativeToolTip": "Data\\Models\\Monster.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:26:38.956Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "MonsterRechercheDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterRechercheDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\MonsterRechercheDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterRechercheDTO.cs",
-              "RelativeToolTip": "DTOs\\MonsterRechercheDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T18:45:30.055Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "MonsterPaginationDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterPaginationDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\MonsterPaginationDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterPaginationDTO.cs",
-              "RelativeToolTip": "DTOs\\MonsterPaginationDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T02:21:34.848Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "MonsterResumeDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterResumeDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\MonsterResumeDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterResumeDTO.cs",
-              "RelativeToolTip": "DTOs\\MonsterResumeDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:08:06.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "MonsterCombatDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterCombatDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\MonsterCombatDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterCombatDTO.cs",
-              "RelativeToolTip": "DTOs\\MonsterCombatDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T02:03:37.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "GameGridDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\GameGridDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\GameGridDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\GameGridDTO.cs",
-              "RelativeToolTip": "DTOs\\GameGridDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:43:45.31Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:26:59.061Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
               "Title": "TuileController.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\TuileController.cs",
               "RelativeDocumentMoniker": "Controllers\\TuileController.cs",
@@ -639,96 +346,111 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "20261220030452_AjoutCompetences.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220030452_AjoutCompetences.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261220030452_AjoutCompetences.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220030452_AjoutCompetences.cs",
-              "RelativeToolTip": "Migrations\\20261220030452_AjoutCompetences.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAAAtAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "PersonnageController.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\PersonnageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PersonnageController.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\PersonnageController.cs",
+              "RelativeToolTip": "Controllers\\PersonnageController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAA1wKcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T03:04:52.224Z",
+              "WhenOpened": "2026-12-13T21:19:54.122Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAmwIoAAABLAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "ExpeditionService.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\ExpeditionService.cs",
+              "RelativeDocumentMoniker": "Services\\ExpeditionService.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\ExpeditionService.cs*",
+              "RelativeToolTip": "Services\\ExpeditionService.cs*",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAuwJgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T15:50:14.784Z",
+              "WhenOpened": "2026-12-21T02:53:00.547Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "InstanceMonsterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\InstanceMonsterDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\InstanceMonsterDTO.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\InstanceMonsterDTO.cs",
-              "RelativeToolTip": "DTOs\\InstanceMonsterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:41:36.091Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-20T01:24:00.517Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 9,
               "Title": "CombatService.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\CombatService.cs",
               "RelativeDocumentMoniker": "Services\\CombatService.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\CombatService.cs",
-              "RelativeToolTip": "Services\\CombatService.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAIwBkAAABdAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\CombatService.cs*",
+              "RelativeToolTip": "Services\\CombatService.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T22:13:37.336Z"
+              "WhenOpened": "2026-12-13T22:13:37.336Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 10,
+              "Title": "ExplorationServices.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\ExplorationServices.cs",
+              "RelativeDocumentMoniker": "Services\\ExplorationServices.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\ExplorationServices.cs",
+              "RelativeToolTip": "Services\\ExplorationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T02:52:45.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "InstanceMonsterService.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\InstanceMonsterService.cs",
               "RelativeDocumentMoniker": "Services\\InstanceMonsterService.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\InstanceMonsterService.cs",
               "RelativeToolTip": "Services\\InstanceMonsterService.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAuwDwAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:49:41.773Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-09-08T18:32:01.962Z",
+              "WhenOpened": "2026-12-13T20:49:41.773Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 13,
+              "Title": "GenererTuilesService.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\GenererTuilesService.cs",
+              "RelativeDocumentMoniker": "Services\\GenererTuilesService.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\GenererTuilesService.cs",
+              "RelativeToolTip": "Services\\GenererTuilesService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:44:04.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CalculCombat.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\CalculCombat.cs",
+              "RelativeDocumentMoniker": "Services\\CalculCombat.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\CalculCombat.cs*",
+              "RelativeToolTip": "Services\\CalculCombat.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T03:27:05.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResultatExpeditionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ResultatExpeditionDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ResultatExpeditionDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ResultatExpeditionDTO.cs*",
+              "RelativeToolTip": "DTOs\\ResultatExpeditionDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T02:45:03.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "VilleService.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\VilleService.cs",
               "RelativeDocumentMoniker": "Services\\VilleService.cs",
@@ -736,23 +458,415 @@
               "RelativeToolTip": "Services\\VilleService.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAowBsAAABqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T21:01:08.278Z"
+              "WhenOpened": "2026-12-13T21:01:08.278Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "GenererTuilesService.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\GenererTuilesService.cs",
-              "RelativeDocumentMoniker": "Services\\GenererTuilesService.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Services\\GenererTuilesService.cs",
-              "RelativeToolTip": "Services\\GenererTuilesService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA9wBoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "EvenementExpeditionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\EvenementExpeditionDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\EvenementExpeditionDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\EvenementExpeditionDTO.cs*",
+              "RelativeToolTip": "DTOs\\EvenementExpeditionDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T20:44:04.88Z"
+              "WhenOpened": "2026-12-21T02:42:54.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TypeEvenementExpedition.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TypeEvenementExpedition.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\TypeEvenementExpedition.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TypeEvenementExpedition.cs*",
+              "RelativeToolTip": "Data\\Models\\TypeEvenementExpedition.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T02:40:25.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConsultationCompetenceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationCompetenceDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ConsultationCompetenceDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationCompetenceDTO.cs",
+              "RelativeToolTip": "DTOs\\ConsultationCompetenceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T03:21:57.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\AuthDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\AuthDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:38:56.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CompetenceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CompetenceDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompetenceDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CompetenceDTO.cs",
+              "RelativeToolTip": "DTOs\\CompetenceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T03:07:35.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Competence.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Competence.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Competence.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Competence.cs",
+              "RelativeToolTip": "Data\\Models\\Competence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T02:57:39.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreationQueteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CreationQueteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreationQueteDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CreationQueteDTO.cs",
+              "RelativeToolTip": "DTOs\\CreationQueteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:51:17.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ParticipantQueteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ParticipantQueteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ParticipantQueteDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ParticipantQueteDTO.cs",
+              "RelativeToolTip": "DTOs\\ParticipantQueteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T20:26:06.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Quete.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Quete.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Quete.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Quete.cs",
+              "RelativeToolTip": "Data\\Models\\Quete.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:32:23.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Tuile.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Tuile.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Tuile.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Tuile.cs",
+              "RelativeToolTip": "Data\\Models\\Tuile.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T18:23:46.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConsultationQueteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationQueteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ConsultationQueteDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\ConsultationQueteDTO.cs",
+              "RelativeToolTip": "DTOs\\ConsultationQueteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T20:54:45.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PersonnageQueteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageQueteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PersonnageQueteDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageQueteDTO.cs",
+              "RelativeToolTip": "DTOs\\PersonnageQueteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T20:18:22.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UtilisateursPersonnagesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\UtilisateursPersonnagesDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\UtilisateursPersonnagesDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\UtilisateursPersonnagesDTO.cs",
+              "RelativeToolTip": "DTOs\\UtilisateursPersonnagesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T02:51:08.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "Data\\Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T15:13:52.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PersonnageDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PersonnageDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\PersonnageDTO.cs",
+              "RelativeToolTip": "DTOs\\PersonnageDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:38:59.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Personnage.cs.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Personnage.cs.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Personnage.cs.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Personnage.cs.cs",
+              "RelativeToolTip": "Data\\Models\\Personnage.cs.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T15:14:16.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TuileDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\TuileDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\TuileDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\TuileDTO.cs",
+              "RelativeToolTip": "DTOs\\TuileDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:39:00.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20261220194649_AjoutQuetes.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220194649_AjoutQuetes.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261220194649_AjoutQuetes.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220194649_AjoutQuetes.cs",
+              "RelativeToolTip": "Migrations\\20261220194649_AjoutQuetes.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:46:50.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MyLittleRPGContext.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Context\\MyLittleRPGContext.cs",
+              "RelativeDocumentMoniker": "Data\\Context\\MyLittleRPGContext.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Context\\MyLittleRPGContext.cs",
+              "RelativeToolTip": "Data\\Context\\MyLittleRPGContext.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAkwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T18:26:46.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CombatResultDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CombatResultDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CombatResultDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\CombatResultDTO.cs",
+              "RelativeToolTip": "DTOs\\CombatResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:40:52.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TuileDecouverte.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TuileDecouverte.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\TuileDecouverte.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\TuileDecouverte.cs",
+              "RelativeToolTip": "Data\\Models\\TuileDecouverte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T22:00:11.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "InstanceMonster.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\InstanceMonster.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\InstanceMonster.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\InstanceMonster.cs",
+              "RelativeToolTip": "Data\\Models\\InstanceMonster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:38:12.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Monster.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Monster.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Data\\Models\\Monster.cs",
+              "RelativeToolTip": "Data\\Models\\Monster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T18:26:38.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MonsterRechercheDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterRechercheDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MonsterRechercheDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterRechercheDTO.cs",
+              "RelativeToolTip": "DTOs\\MonsterRechercheDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T18:45:30.055Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 41,
+              "Title": "MonsterPaginationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterPaginationDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MonsterPaginationDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterPaginationDTO.cs",
+              "RelativeToolTip": "DTOs\\MonsterPaginationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T02:21:34.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MonsterResumeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterResumeDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MonsterResumeDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterResumeDTO.cs",
+              "RelativeToolTip": "DTOs\\MonsterResumeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:08:06.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MonsterCombatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterCombatDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MonsterCombatDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\MonsterCombatDTO.cs",
+              "RelativeToolTip": "DTOs\\MonsterCombatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T02:03:37.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GameGridDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\GameGridDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\GameGridDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\GameGridDTO.cs",
+              "RelativeToolTip": "DTOs\\GameGridDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:43:45.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T18:26:59.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20261220030452_AjoutCompetences.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220030452_AjoutCompetences.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261220030452_AjoutCompetences.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261220030452_AjoutCompetences.cs",
+              "RelativeToolTip": "Migrations\\20261220030452_AjoutCompetences.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T03:04:52.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "InstanceMonsterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\InstanceMonsterDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\InstanceMonsterDTO.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\DTOs\\InstanceMonsterDTO.cs",
+              "RelativeToolTip": "DTOs\\InstanceMonsterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:41:36.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T01:24:00.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-08T18:32:01.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
               "Title": "20261213204251_AjoutInstanceMonsterEtVilleDomicile.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261213204251_AjoutInstanceMonsterEtVilleDomicile.cs",
               "RelativeDocumentMoniker": "Migrations\\20261213204251_AjoutInstanceMonsterEtVilleDomicile.cs",
@@ -764,7 +878,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 52,
               "Title": "20261104151726_AjoutUtilisateurPersonnage.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261104151726_AjoutUtilisateurPersonnage.cs",
               "RelativeDocumentMoniker": "Migrations\\20261104151726_AjoutUtilisateurPersonnage.cs",
@@ -776,7 +890,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 50,
               "Title": "MyLittleRPGContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\MyLittleRPGContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "Migrations\\MyLittleRPGContextModelSnapshot.cs",
@@ -788,7 +902,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 60,
               "Title": "20261104152045_AjoutUtilisateurPersonnage2.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261104152045_AjoutUtilisateurPersonnage2.cs",
               "RelativeDocumentMoniker": "Migrations\\20261104152045_AjoutUtilisateurPersonnage2.cs",
@@ -800,7 +914,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 56,
               "Title": "20260908191249_Initial.cs",
               "DocumentMoniker": "C:\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908191249_Initial.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908191249_Initial.cs",
@@ -812,7 +926,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 58,
               "Title": "20260923143930_ReTranslate.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20260923143930_ReTranslate.cs",
               "RelativeDocumentMoniker": "Migrations\\20260923143930_ReTranslate.cs",
@@ -824,7 +938,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 51,
               "Title": "20261021151511_AjoutDecouvert.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261021151511_AjoutDecouvert.cs",
               "RelativeDocumentMoniker": "Migrations\\20261021151511_AjoutDecouvert.cs",
@@ -836,7 +950,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 59,
               "Title": "20261021124948_Type2Nullable.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261021124948_Type2Nullable.cs",
               "RelativeDocumentMoniker": "Migrations\\20261021124948_Type2Nullable.cs",
@@ -848,7 +962,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 53,
               "Title": "20260908191934_Initial.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20260908191934_Initial.cs",
               "RelativeDocumentMoniker": "Migrations\\20260908191934_Initial.cs",
@@ -860,7 +974,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 54,
               "Title": "20261019120149_switchPA.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Projet_RPG\\APIJeu\\MyLittleRPGAPI\\Migrations\\20261019120149_switchPA.cs",
               "RelativeDocumentMoniker": "Migrations\\20261019120149_switchPA.cs",
@@ -872,7 +986,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 57,
               "Title": "20260908190949_Initial.cs",
               "DocumentMoniker": "C:\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908190949_Initial.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908190949_Initial.cs",
@@ -884,7 +998,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 55,
               "Title": "20260908191309_Initial.cs",
               "DocumentMoniker": "C:\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908191309_Initial.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\T1\\E3\\MyLittleRPGAPI\\Migrations\\20260908191309_Initial.cs",

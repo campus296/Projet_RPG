@@ -261,6 +261,37 @@
         }
       }
     },
+    "/api/Expedition/simuler": {
+      "post": {
+        "tags": [
+          "Expedition"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulationDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulationDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulationDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Monster/{id}": {
       "get": {
         "tags": [
@@ -1095,6 +1126,18 @@
           "motDePasse": {
             "minLength": 8,
             "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SimulationDTO": {
+        "type": "object",
+        "properties": {
+          "nombreEvenements": {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
           }
         },
         "additionalProperties": false

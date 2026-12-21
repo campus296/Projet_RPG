@@ -157,6 +157,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MyLittleRPG.Controllers.ExpeditionController",
+    "Method": "SimulerExpedition",
+    "RelativePath": "api/Expedition/simuler",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "MyLittleRPG.DTOs.SimulationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MyLittleRPGAPI.Controllers.MonsterController",
     "Method": "GetById",
     "RelativePath": "api/Monster/{id}",

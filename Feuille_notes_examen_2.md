@@ -122,7 +122,41 @@ public class CompetenceController : ControllerBase
     public CompetenceController(MyLittleRPGContext context) { _context = context; }
 }
 ```
-`[FromQuery]` : après `?`; `[FromRoute]` : chemin; `[FromBody]` : JSON.
+### Provenance des paramètres (Model Binding)
+
+| Attribut | Provenance | Exemple |
+|---|---|---|
+| `[FromBody]` | Corps HTTP (généralement JSON) | `[FromBody] SimulationDTO dto` |
+| `[FromQuery]` | Paramètres après `?` | `[FromQuery] int page` |
+| `[FromRoute]` | Chemin de l’URL | `[FromRoute] int id` |
+| `[FromHeader]` | En-têtes HTTP | `[FromHeader(Name = "Accept-Language")] string langue` |
+| `[FromForm]` | Données de formulaire | `[FromForm] IFormFile image` |
+| `[FromServices]` | Injection de dépendances côté serveur | `[FromServices] MyLittleRPGContext context` |
+
+```csharp
+// GET /api/Monster/42
+[HttpGet("{id}")]
+public IActionResult Obtenir([FromRoute] int id) { /* ... */ }
+
+// GET /api/Monster/recherche?forceMin=10&page=2
+[HttpGet("recherche")]
+public IActionResult Rechercher([FromQuery] int forceMin, [FromQuery] int page) { /* ... */ }
+
+// POST /api/Expedition/simuler — JSON : { "nombreEvenements": 5 }
+[HttpPost("simuler")]
+public IActionResult Simuler([FromBody] SimulationDTO dto) { /* ... */ }
+
+// PUT /api/Competence/42 — ID dans la route, DTO dans le corps
+[HttpPut("{id}")]
+public IActionResult Modifier([FromRoute] int id, [FromBody] CompetenceDTO dto) { /* ... */ }
+```
+
+Exemples de signatures (corps des méthodes à compléter).
+
+Avec `[ApiController]`, ASP.NET Core déduit généralement la provenance : paramètre présent dans la route → FromRoute; objet complexe non enregistré comme service → FromBody; autre paramètre simple → FromQuery. Les annotations explicites améliorent la lisibilité.
+
+Un seul `[FromBody]` par action : regrouper les propriétés dans un DTO. Pour les fichiers, utiliser `[FromForm]` avec `multipart/form-data`. `[FromServices]` ne reçoit aucune donnée du client. Les claims d’authentification se récupèrent avec `User.FindFirstValue()`, pas avec un attribut From.
+
 
 ### GET
 ```csharp
